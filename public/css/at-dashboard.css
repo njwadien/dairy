@@ -1,0 +1,102 @@
+/* ===============================
+   GLOBAL TABLE RAPAT & FLEKSIBEL
+   =============================== */
+
+.table {
+    table-layout: auto;
+    width: auto;
+}
+
+.table th,
+.table td {
+    padding: 3px 6px;
+    font-size: 11px;
+    white-space: nowrap; /* biar kolom ngikut isi */
+}
+
+.table-bordered {
+    border-collapse: collapse;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border: 1px solid #696969 !important;
+}
+
+/* ======================================
+   CHECK EVERY 30 MIN – COMPACT (NORMAL)
+   ====================================== */
+
+.check-30min-table {
+    table-layout: auto;
+    width: max-content;   /* 🔥 biar ga maksa full layar */
+    font-size: 11px;      /* cukup kecil tapi kebaca */
+}
+
+/* semua cell */
+.check-30min-table th,
+.check-30min-table td {
+    padding: 4px 6px;     /* 🔥 ini ngatur tinggi baris */
+    line-height: 1.25;    /* 🔥 jangan terlalu gepeng */
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* kolom parameter */
+.check-30min-table th:first-child,
+.check-30min-table td:first-child {
+    text-align: left;
+    font-weight: 600;
+}
+
+/* kolom standard */
+.check-30min-table th:nth-child(2),
+.check-30min-table td:nth-child(2) {
+    text-align: left;
+    font-size: 10.5px;
+}
+
+/* ===============================
+   CHECK EVERY 30 MIN – JAM RAPET
+   =============================== */
+
+.check-30min-table
+th:not(:first-child):not(:nth-child(2)),
+.check-30min-table
+td:not(:first-child):not(:nth-child(2)) {
+
+    padding: 2px 4px;   /* 🔥 dari 3–5 jadi 2–4 */
+    font-size: 9.5px;   /* 🔥 dikit aja, jangan terlalu kecil */
+}
+
+.prep-check-table {
+    width: auto !important;
+    table-layout: auto;
+    font-size: 10px;
+}
+
+.prep-check-table td {
+    padding: 2px 6px;
+    white-space: nowrap;
+}
+
+.prep-check-table td:nth-child(2),
+.prep-check-table td:nth-child(4) {
+    padding: 0 4px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.prep-check-wrapper table {
+    width: auto;
+}
+
+.prep-check-wrapper th,
+.prep-check-wrapper td {
+    white-space: nowrap;
+    padding: 3px 6px;
+}
+
+.notes-table td {
+    white-space: normal; /* cuma notes yang boleh wrap */
+}
