@@ -1,0 +1,2907 @@
+body,
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6,
+p,
+.navbar,
+.brand,
+.btn-simple,
+.alert,
+a,
+.td-name,
+td,
+button.close {
+    font-family: Nunito, sans-serif;
+}
+
+body,
+html {
+    font-size: 15px;
+    background: #ffffff;
+}
+
+.sidebar,
+.sidebar[data-background-color="white"] {
+    box-shadow: none;
+}
+
+@media (min-width: 992px) {
+
+    .sidebar .nav,
+    .sidebar[data-background-color="white"] .nav {
+        margin-top: 10px;
+    }
+}
+
+.sidebar.sidebar-style-2 .nav .nav-item a {
+    padding: 7px 12px;
+    border-radius: 12px;
+}
+
+.sidebar.sidebar-style-2 .nav .nav-item a:hover p,
+.sidebar.sidebar-style-2 .nav .nav-item a:hover i,
+.sidebar.sidebar-style-2 .nav .nav-item a:focus p,
+.sidebar.sidebar-style-2 .nav .nav-item a:focus i,
+.sidebar.sidebar-style-2 .nav .nav-item a[data-toggle=collapse][aria-expanded=true] p,
+.sidebar.sidebar-style-2 .nav .nav-item a[data-toggle=collapse][aria-expanded=true] i {
+    color: #14438B !important;
+}
+
+.sidebar.sidebar-style-2 .nav .nav-item a p {
+    line-height: normal;
+    color: #575962 !important;
+}
+
+.sidebar.sidebar-style-2 .nav .nav-item a i {
+    font-size: 21px !important;
+}
+
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active {
+    background: #14438B !important;
+    box-shadow: 0 17px 20px -8px rgba(77, 91, 236, .231372549);
+}
+
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active p,
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active i {
+    color: #ffffff !important;
+}
+
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active:hover p,
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active:hover i,
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active:focus p,
+.sidebar.sidebar-style-2 .nav.nav-primary .nav-item .active:focus i {
+    color: #ffffff !important;
+}
+
+.sidebar .nav.nav-primary>.nav-item a:focus i,
+.sidebar .nav.nav-primary>.nav-item a:hover i,
+.sidebar .nav.nav-primary>.nav-item a[data-toggle=collapse][aria-expanded=true] i,
+.sidebar[data-background-color=white] .nav.nav-primary>.nav-item a:focus i,
+.sidebar[data-background-color=white] .nav.nav-primary>.nav-item a:hover i,
+.sidebar[data-background-color=white] .nav.nav-primary>.nav-item a[data-toggle=collapse][aria-expanded=true] i {
+    color: #14438B !important
+}
+
+.main-panel>.container {
+    background: #f4f7fb;
+    margin-top: 79px;
+    max-width: 98.5% !important;
+    border-radius: 21px;
+}
+
+@media screen and (max-width: 991.5px) {
+    .main-panel>.container {
+        max-width: 97.5% !important;
+        padding-left: 25px !important;
+        padding-right: 25px !important;
+    }
+}
+
+.page-inner {
+    padding: 30px 0;
+}
+
+@media (min-width: 992px) {
+    .page-inner {
+        padding-right: 40px;
+        padding-left: 40px;
+    }
+}
+
+.navbar .navbar-nav .topbar-user .profile-pic {
+    color: #2a2f5b;
+}
+
+.navbar .navbar-nav .topbar-user .profile-pic:hover,
+.navbar .navbar-nav .topbar-user .profile-pic:focus {
+    background: #ffffff;
+}
+
+.user-box .u-text {
+    align-content: center;
+}
+
+.user-box .u-text .text-muted {
+    font-size: 11px;
+}
+
+.dropdown-item {
+    font-size: 15px;
+    color: #575962;
+}
+
+.dropdown-item:focus {
+    color: #575962 !important;
+    background: #f8f9fa !important;
+}
+
+div.dropdown-item {
+    background: transparent !important;
+}
+
+.dropdown-divider {
+    border-top: 1px solid #ebedf2;
+}
+
+.btn {
+    padding: .6rem 1rem;
+    border-radius: 10px;
+}
+
+.btn:hover,
+.btn:focus {
+    opacity: 1;
+}
+
+.btn-sm {
+    font-size: 14px;
+    padding: 5px 10px !important;
+}
+
+.btn-primary {
+    background: #14438B !important;
+    border-color: #14438B !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:disabled {
+    color: #ffffff !important;
+    background: #5249fe !important;
+    border-color: #5249fe !important;
+}
+
+.btn-secondary {
+    background: #31316a !important;
+    border-color: #31316a !important;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus,
+.btn-secondary:disabled {
+    color: #ffffff !important;
+    background: #31316a !important;
+    border-color: #31316a !important;
+}
+
+.btn-warning {
+    color: #ffffff !important;
+    background: #ffad46 !important;
+    border-color: #ffad46 !important;
+}
+
+.btn-warning:hover,
+.btn-warning:focus,
+.btn-warning:disabled {
+    color: #ffffff !important;
+    background: #ffad46 !important;
+    border-color: #ffad46 !important;
+}
+
+.text-brand {
+    color: #ee5050 !important;
+}
+
+.text-hash {
+    color: #ee5050 !important;
+    font-size: 20px !important;
+}
+
+.text-primary,
+.text-primary a {
+    color: #14438B !important;
+}
+
+.text-primary:hover,
+.text-primary a:hover {
+    color: #5249fe !important;
+}
+
+.bg-primary-subtle {
+    background-color: #dddbff !important;
+}
+
+.card {
+    --bs-card-spacer-y: 1rem;
+    --bs-card-spacer-x: 1rem;
+    border-radius: 12px !important;
+}
+
+.card .card-body {
+    padding: 1rem;
+}
+
+.card-category {
+    color: #575962;
+}
+
+.card-stats .icon-big.icon-black,
+.card-stats .icon-big.icon-primary,
+.card-stats .icon-big.icon-secondary,
+.card-stats .icon-big.icon-success,
+.card-stats .icon-big.icon-info,
+.card-stats .icon-big.icon-warning,
+.card-stats .icon-big.icon-danger {
+    border-radius: 10px;
+}
+
+.card-stats .icon-big.icon-primary {
+    background: #726BFF;
+}
+
+.card-stats .icon-big.icon-success {
+    background: #36c76c;
+}
+
+.card-stats .icon-big.icon-warning {
+    background: #eab01c;
+}
+
+.breadcrumb-item .badge {
+    border-radius: 6px;
+    font-size: 13px !important;
+    padding: 5px 10px;
+    font-weight: 600;
+    border: none;
+}
+
+.alert {
+    padding: 16px 18px;
+    border-radius: 12px;
+    color: #29343d !important;
+    box-shadow: none;
+}
+
+.alert-title {
+    margin-bottom: 40px;
+}
+
+.alert-secondary {
+    background-color: #f4f7fb !important;
+    border: 1px solid #eef5fd !important;
+    border-left: none;
+}
+
+.alert-primary {
+    color: #14438B !important;
+    background-color: #dddbff !important;
+    border: 1px solid #c1bdff !important;
+    border-left: none;
+}
+
+.alert-success {
+    color: #36c76c !important;
+    background-color: #ebfaf0 !important;
+    border: 1px solid #cbf4da !important;
+    border-left: none;
+}
+
+.alert-danger {
+    color: #ff6692 !important;
+    background-color: #ffccbd !important;
+    border: 1px solid #ffc2d3 !important;
+    border-left: none;
+}
+
+label {
+    color: #29343d !important;
+    font-size: 1rem !important;
+}
+
+.form-control {
+    color: #29343d !important;
+    border-color: #e0e6eb;
+    padding: .4rem 1rem;
+    border-width: 1px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #b1adff;
+}
+
+.form-select {
+    color: #29343d !important;
+    border-color: #e0e6eb;
+    padding: .6rem 1rem;
+    border-radius: 8px;
+}
+
+.form-select:focus {
+    border-color: #b1adff;
+}
+
+.form-text {
+    margin-top: .75rem;
+    font-size: 13px;
+}
+
+.form-text .badge {
+    font-size: 13px !important;
+    margin-bottom: .5rem;
+}
+
+.table {
+    --bs-table-color: #29343d;
+}
+
+.table thead th {
+    text-transform: none;
+    padding: 14px 24px !important;
+}
+
+.table td,
+.table th {
+    font-size: 11px;
+    border-color: rgba(17, 28, 45, 0.0509803922) !important;
+}
+
+.table>tbody>tr>td,
+.table>tbody>tr>th {
+    padding: 14px 24px !important;
+}
+
+.pagination>li>a,
+.pagination>li:first-child>a,
+.pagination>li:last-child>a,
+.pagination>li>span,
+.pagination>li:first-child>span,
+.pagination>li:last-child>span {
+    border-radius: 10px !important;
+    margin: 0 2px;
+    color: #29343d;
+    border-color: #e0e6eb;
+}
+
+.pagination>li>a:hover,
+.pagination>li:first-child>a:hover,
+.pagination>li:last-child>a:hover,
+.pagination>li>span:hover,
+.pagination>li:first-child>span:hover,
+.pagination>li:last-child>span:hover {
+    color: #ffffff;
+    background-color: #14438B;
+    border-color: #14438B;
+}
+
+.page-item {
+    margin-left: 5px;
+}
+
+.page-link {
+    padding: 5px 12px;
+}
+
+.page-link.active,
+.active>.page-link {
+    background-color: #14438B;
+    border-color: #14438B;
+}
+
+.page-link.disabled,
+.disabled>.page-link {
+    color: #697a8d !important;
+    background-color: #ebedf2;
+}
+
+.pagination-links p {
+    font-size: 15px;
+}
+
+.modal-content {
+    border-radius: 12px;
+}
+
+.modal-header {
+    border-bottom: 1px solid #e0e6eb;
+}
+
+.modal-title {
+    color: #29343d;
+    font-size: 17px;
+}
+
+.modal-footer {
+    border-top: 1px solid #e0e6eb;
+}
+
+.flatpickr-day.inRange,
+.flatpickr-day.prevMonthDay.inRange,
+.flatpickr-day.nextMonthDay.inRange,
+.flatpickr-day.today.inRange,
+.flatpickr-day.prevMonthDay.today.inRange,
+.flatpickr-day.nextMonthDay.today.inRange,
+.flatpickr-day:hover,
+.flatpickr-day.prevMonthDay:hover,
+.flatpickr-day.nextMonthDay:hover,
+.flatpickr-day:focus,
+.flatpickr-day.prevMonthDay:focus,
+.flatpickr-day.nextMonthDay:focus {
+    cursor: pointer;
+    outline: 0;
+    background: #b1adff;
+    border-color: #b1adff;
+    color: #fff;
+}
+
+.flatpickr-day.today {
+    border-color: #b1adff;
+}
+
+.flatpickr-day.today:hover,
+.flatpickr-day.today:focus {
+    border-color: #b1adff;
+    background: #b1adff;
+    color: #fff;
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.selected.inRange,
+.flatpickr-day.startRange.inRange,
+.flatpickr-day.endRange.inRange,
+.flatpickr-day.selected:focus,
+.flatpickr-day.startRange:focus,
+.flatpickr-day.endRange:focus,
+.flatpickr-day.selected:hover,
+.flatpickr-day.startRange:hover,
+.flatpickr-day.endRange:hover,
+.flatpickr-day.selected.prevMonthDay,
+.flatpickr-day.startRange.prevMonthDay,
+.flatpickr-day.endRange.prevMonthDay,
+.flatpickr-day.selected.nextMonthDay,
+.flatpickr-day.startRange.nextMonthDay,
+.flatpickr-day.endRange.nextMonthDay {
+    background: #b1adff;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+    color: #fff;
+    border-color: #b1adff;
+}
+
+.flatpickr-day.selected.startRange+.endRange:not(:nth-child(7n+1)),
+.flatpickr-day.startRange.startRange+.endRange:not(:nth-child(7n+1)),
+.flatpickr-day.endRange.startRange+.endRange:not(:nth-child(7n+1)) {
+    -webkit-box-shadow: -10px 0 0 #b1adff;
+    box-shadow: -10px 0 0 #b1adff;
+}
+
+.flatpickr-day.week.selected {
+    border-radius: 0;
+    -webkit-box-shadow: -5px 0 0 #b1adff, 5px 0 0 #b1adff;
+    box-shadow: -5px 0 0 #b1adff, 5px 0 0 #b1adff;
+}
+
+.flatpickr-current-month .flatpickr-monthDropdown-months .flatpickr-monthDropdown-month:hover {
+    background: #b1adff !important;
+}
+
+select+.select2-container {
+    width: 100% !important;
+}
+
+.select2-container .select2-selection--single {
+    height: 42px;
+    outline: none;
+}
+
+.select2-container .select2-selection--single .select2-selection__rendered {
+    padding-left: 15px;
+    padding-right: 35px;
+}
+
+.select2-container .select2-selection--multiple .select2-selection__rendered {
+    display: inline-block;
+    overflow: hidden;
+    padding-left: 15px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.select2-dropdown {
+    border: 1px solid #e0e6eb;
+    border-radius: 8px;
+    z-index: 1056;
+}
+
+.select2-results__options {
+    margin: 0 0 10px;
+    padding: 0 16px;
+}
+
+.select2-results__option {
+    color: #29343d !important;
+}
+
+.select2-search--dropdown {
+    padding: 20px 16px 10px;
+}
+
+.select2-container--default .select2-selection--single {
+    border: 1px solid #e0e6eb;
+    border-radius: 8px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #29343d;
+    line-height: 41px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 41px;
+    right: 10px;
+}
+
+.select2-container--default .select2-selection--multiple {
+    border-radius: 8px;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+    border-radius: 8px;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field {
+    color: #29343d;
+    border: 1px solid #e0e6eb;
+    border-radius: 8px;
+    padding: 13px;
+    height: 40px;
+    outline: none;
+}
+
+.select2-container--default .select2-search--dropdown .select2-search__field:focus {
+    outline: none;
+}
+
+.select2-container--classic .select2-selection--single {
+    border-radius: 8px;
+}
+
+.select2-container--classic .select2-selection--single .select2-selection__rendered {
+    color: #29343d;
+}
+
+.select2-container--classic .select2-selection--multiple {
+    border-radius: 8px;
+}
+
+.select2-container--classic .select2-selection--multiple .select2-selection__choice {
+    border-radius: 8px;
+}
+
+.select2-container--default .select2-results__option--selected {
+    background-color: #f4f7fb;
+    border-radius: 6px;
+    padding: 7px 13px;
+}
+
+.select2-container--default .select2-results__option--highlighted.select2-results__option--selectable {
+    background-color: #b1adff;
+    color: #ffffff !important;
+    border-radius: 6px;
+    padding: 7px 13px;
+}
+
+select.select2-hidden-accessible.is-invalid+.select2 .select2-selection {
+    border-color: #dc3545;
+    padding-right: calc(1.5em + 0.75rem);
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='%23dc3545'%3e%3ccircle cx='6' cy='6' r='4.5'/%3e%3cpath stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/%3e%3ccircle cx='6' cy='8.2' r='.6' fill='%23dc3545' stroke='none'/%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right calc(1.9em + 0.1875rem) center;
+    background-size: calc(0.75em + 0.375rem) calc(0.75em + 0.375rem);
+}
+
+.rounded {
+    border-radius: 12px !important;
+}
+
+.border {
+    border: 1px solid #e0e6eb !important;
+}
+
+.border-bottom,
+.border-left,
+.border-right,
+.border-top {
+    border-color: #e0e6eb !important;
+}
+
+.invalid-feedback {
+    font-size: 14px;
+}
+
+p {
+    font-size: 1rem;
+    color: #29343d;
+}
+
+.icon-file {
+    font-size: 90px !important;
+}
+
+.report-title {
+    color: #29343d !important;
+    font-size: 1rem;
+}
+
+.about-title {
+    color: #29343d !important;
+    font-size: 17px !important;
+}
+
+.mb-n25 {
+    margin-bottom: -25px !important;
+}
+
+.footer {
+    border-top: 0;
+}
+
+#kata_kunci_container span {
+    display: inline-block;
+    background: #e9ecef;
+    padding: 2px 6px;
+    margin: 2px 4px 2px 0;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+#kata_kunci_container button {
+    background: none;
+    border: none;
+    color: #dc3545;
+    font-weight: bold;
+    margin-left: 4px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+#kata_kunci_input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+}
+
+#kata_kunci_wrapper:focus-within {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+/* =============================
+   GLOBAL HORIZONTAL SCROLL
+============================= */
+
+.report-scroll-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: visible;
+    padding-bottom: 12px; /* jarak scrollbar */
+}
+
+/* isi report dibuat lebih lebar dari layar */
+.report-scroll-inner {
+    min-width: 1600px;
+}
+
+/* scrollbar style */
+.report-scroll-wrapper::-webkit-scrollbar {
+    height: 10px;
+}
+
+.report-scroll-wrapper::-webkit-scrollbar-thumb {
+    background: #c1c7cd;
+    border-radius: 6px;
+}
+
+.report-scroll-wrapper::-webkit-scrollbar-track {
+    background: #eef1f5;
+}
+
+/* =============================
+   REPORT COMPACT
+============================= */
+
+.report-table th,
+.report-table td {
+    padding: 4px 6px !important;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.report-table th {
+    font-weight: 600;
+    background: #f9fafb;
+    white-space: nowrap;
+}
+
+.report-parameter {
+    table-layout: fixed;
+}
+
+.report-parameter th:first-child {
+    width: 200px;
+}
+
+.report-parameter th:nth-child(2),
+.report-parameter td:nth-child(2) {
+    width: 50px;
+    text-align: center;
+}
+
+.report-parameter th:nth-child(n+3),
+.report-parameter td:nth-child(n+3) {
+    width: 36px;
+    padding: 2px !important;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ===============================
+   FORCE COMPACT FORM (NO SCROLL)
+================================ */
+
+/* matikan scroll di card */
+.form-compact .card,
+.form-compact .card-body {
+    overflow: visible !important;
+}
+
+/* rapatkan card body */
+.form-compact .card-body {
+    padding: 8px 10px !important;
+}
+
+/* header lebih tipis */
+.form-compact .card-header {
+    padding: 6px 10px !important;
+    font-size: 14px;
+}
+
+/* rapatkan jarak antar field */
+.form-compact .row {
+    row-gap: 6px !important;
+}
+
+/* label super rapat */
+.form-compact label {
+    font-size: 12.5px;
+    margin-bottom: 2px;
+}
+
+/* input lebih pendek */
+.form-compact .form-control,
+.form-compact .form-select {
+    height: 32px !important;
+    padding: 4px 8px !important;
+    font-size: 13px;
+}
+
+/* checkbox / select aman */
+.form-compact select.form-control {
+    line-height: 1.2;
+}
+
+/* rapatkan antar card */
+.form-compact .card {
+    margin-bottom: 8px !important;
+}
+
+/* action area */
+.form-compact .text-end {
+    margin-top: 6px;
+}
+/* ===============================
+   DATA PRODUKSI ONE ROW
+================================ */
+
+.form-control-sm,
+.form-select-sm {
+    height: 30px !important;
+    padding: 3px 6px !important;
+    font-size: 13px;
+}
+
+.card-header.py-1 {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+}
+
+.form-control-sm {
+    height: 30px !important;
+    padding: 3px 6px !important;
+    font-size: 13px;
+}
+
+label {
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+/* ===============================
+   FORM SUHU - 2 ROW FIX
+================================ */
+.form-grid-6 {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+}
+
+.form-grid-6 .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grid-6 label {
+    font-size: 12px;
+    margin-bottom: 2px;
+}
+
+.form-grid-6 .form-control {
+    height: 30px;
+    font-size: 13px;
+    padding: 3px 6px;
+}
+/* ===============================
+   FORM SUHU – EXTRA COMPACT
+================================ */
+.form-grid-7-6 {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    column-gap: 10px;   /* jarak samping tetap */
+    row-gap: 4px;       /* 🔥 JARAK ANTAR BARIS DIPERKECIL */
+}
+
+/* wrapper tiap field */
+.form-grid-7-6 .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+/* label lebih rapat */
+.form-grid-7-6 label {
+    font-size: 12px;
+    margin-bottom: 1px; /* 🔥 sebelumnya terlalu besar */
+    line-height: 1.1;
+    white-space: nowrap;
+}
+
+/* input lebih pendek */
+.form-grid-7-6 .form-control {
+    height: 28px;       /* 🔥 lebih pendek */
+    font-size: 13px;
+    padding: 2px 6px;
+}
+
+.sidebar-child {
+    padding-left: 20px;
+}
+
+.sidebar-child li a {
+    font-size: 14px;
+    padding: 5px 15px;
+}
+
+
+.nav-item.active-parent > .nav-link {
+    background: #ffffff;
+    color: #fff;
+    border-radius: 12px;
+}
+
+.arrow-produksi {
+    transition: transform .2s ease;
+}
+
+.active-parent .arrow-produksi {
+    transform: rotate(180deg);
+}
+
+
+/* background link child aktif */
+.nav-collapse a.active {
+    background-color: #14448b57 !important;
+    border-radius: 10px;
+}
+
+/* teks child aktif jadi PUTIH */
+.nav-collapse a.active .sub-item {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* jaga saat hover */
+.nav-collapse a.active:hover .sub-item {
+    color: #ffffff !important;
+}
+
+.std-text {
+        min-height: 32px; /* kunci tinggi standar */
+        line-height: 1.2;
+    }
+
+    .wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    z-index: 1000;
+}
+
+.main-panel {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+/* HILANGKAN TOTAL GAP parent ke child */
+.sidebar .nav-collapse {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+/* HILANGKAN JARAK BAWAH ITEM TERAKHIR SUBMENU */
+.sidebar .nav-collapse li {
+    margin-bottom: 0 !important;
+}
+
+html, body {
+    overflow-x: hidden !important;
+}
+/* =========================================================
+   DASHBOARD FINISH GOOD – SEARCH RESULT LAYOUT
+   (SAFE – TIDAK BENTROK CSS GLOBAL)
+========================================================= */
+
+/* area dashboard fg */
+.page-inner {
+    padding-top: 10px;
+}
+
+/* filter */
+.page-inner .card:first-child {
+    border: 1px solid #eef1f5;
+}
+
+/* header card */
+.page-inner .card-header {
+    background: #ffffff;
+    font-size: 15px;
+    padding: 10px 16px;
+    border-bottom: 1px solid #eef1f5;
+}
+
+/* body card */
+.page-inner .card-body {
+    padding: 16px;
+}
+
+/* header info – input readonly tetap rapi */
+.page-inner input[readonly] {
+    background-color: #f9fafb;
+    cursor: default;
+}
+
+/* =========================
+   TABLE RESULT
+========================= */
+
+.page-inner table {
+    margin-bottom: 0;
+}
+
+/* table header */
+.page-inner .table thead th {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 18px !important;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+    white-space: nowrap;
+}
+
+/* table body */
+.page-inner .table tbody td {
+    font-size: 11px;
+    padding: 12px 18px !important;
+    vertical-align: middle;
+    background: #ffffff;
+}
+
+/* hover row */
+.page-inner .table-hover tbody tr:hover {
+    background-color: #f4f7fb;
+}
+
+/* no data row */
+.page-inner .table td.text-muted {
+    font-style: italic;
+}
+
+/* responsive fix */
+.page-inner .table-responsive {
+    border-radius: 0 0 12px 12px;
+}
+
+/* =========================
+   LINE TITLE
+========================= */
+.page-inner .card-header.fw-bold {
+    display: flex;
+    align-items: center;
+}
+
+/* =========================
+   SIGNATURE
+========================= */
+.signature-pad {
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+/* button rapih */
+.page-inner .btn-sm {
+    padding: 4px 10px !important;
+    font-size: 13px;
+}
+
+/* =========================
+   MOBILE TWEAK
+========================= */
+@media (max-width: 768px) {
+    .page-inner .table thead {
+        font-size: 13px;
+    }
+
+    .page-inner .card-body {
+        padding: 12px;
+    }
+}
+
+/* ===============================
+   GLOBAL FONT & BODY
+================================ */
+body,
+h1,h2,h3,h4,h5,h6,
+p,td,th,label,a,button {
+    font-family: Nunito, sans-serif;
+}
+
+html, body {
+    font-size: 11px;
+    background: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ===============================
+   MAIN PANEL FIX
+================================ */
+.wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    z-index: 1000;
+}
+
+.main-panel {
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+
+.main-panel > .container {
+    background: #f4f7fb;
+    margin-top: 80px;
+    max-width: 98.5%;
+    border-radius: 20px;
+}
+
+/* ===============================
+   CARD & PAGE
+================================ */
+.page-inner {
+    padding: 16px 24px;
+}
+
+.card {
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+/* ===============================
+   TABLE GLOBAL
+================================ */
+.table {
+    color: #29343d;
+}
+
+.table th {
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* garis soft */
+.table-bordered > :not(caption) > * > * {
+    border-color: #e5e7eb;
+}
+
+/* ===============================
+   PREPARATION CHECK
+================================ */
+.prep-check-table th {
+    background: #cbcbcb !important;
+    color: #fff;
+    padding: 6px !important;
+    font-size: 14px;
+}
+
+/* ===============================
+   REPORT SCROLL (CHECK 30 MIN)
+================================ */
+.report-scroll-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.report-scroll-inner {
+    min-width: 1800px;
+}
+
+.report-scroll-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.report-scroll-wrapper::-webkit-scrollbar-thumb {
+    background: #c1c7cd;
+    border-radius: 6px;
+}
+
+/* table compact */
+.check-30min-table th,
+.check-30min-table td {
+    padding: 6px 8px !important;
+    font-size: 11px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ===============================
+   GRID TABLE BAWAH
+================================ */
+.at-grid th,
+.at-grid td,
+.notes-table th,
+.notes-table td {
+    padding: 6px 8px !important;
+    font-size: 13px;
+}
+
+/* notes tinggi */
+.notes-table td {
+    vertical-align: top;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+    .main-panel {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* =========================================================
+   MODERN DASHBOARD AT
+========================================================= */
+
+.dashboard-at {
+    background: #ffffff;
+}
+
+/* =====================
+   CARD MODERN
+===================== */
+.dashboard-at .card {
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.dashboard-at .card-body {
+    padding: 24px;
+}
+
+/* =====================
+   TABLE MODERN
+===================== */
+.dashboard-at table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+}
+
+/* border lembut */
+.dashboard-at .table-bordered {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* cell */
+.dashboard-at .table-bordered th,
+.dashboard-at .table-bordered td {
+    border: 1px solid #e5e7eb;
+    padding: 10px 12px;
+    font-size: 11px;
+    color: #2f3b4c;
+}
+
+/* header */
+.dashboard-at thead th {
+    background: #f1f5f9;
+    font-weight: 600;
+    color: #0f172a;
+    text-align: center;
+}
+
+/* zebra soft */
+.dashboard-at tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+/* hover halus */
+.dashboard-at tbody tr:hover {
+    background: #f1f5f9;
+}
+
+/* =====================
+   CHECK 30 MIN (WIDE)
+===================== */
+.dashboard-at .check-30min-table th,
+.dashboard-at .check-30min-table td {
+    white-space: nowrap;
+    text-align: center;
+    font-size: 13px;
+    padding: 8px;
+}
+
+/* scroll modern */
+.dashboard-at .report-scroll-wrapper {
+    overflow-x: auto;
+    padding-bottom: 8px;
+}
+
+.dashboard-at .report-scroll-inner {
+    min-width: 1800px;
+}
+
+.dashboard-at .report-scroll-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.dashboard-at .report-scroll-wrapper::-webkit-scrollbar-thumb {
+    background: #ffffff;
+    border-radius: 999px;
+}
+
+/* =====================
+   NOTES
+===================== */
+.dashboard-at .notes-table td {
+    vertical-align: top;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =====================
+   SECTION SPACING
+===================== */
+.dashboard-at .section-gap {
+    margin-bottom: 32px;
+}
+
+/* =====================
+   FOOTER TABLE
+===================== */
+.dashboard-at .footer-table th {
+    background: #e2e8f0;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .dashboard-at .card-body {
+        padding: 16px;
+    }
+
+    .dashboard-at .table-bordered th,
+    .dashboard-at .table-bordered td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+/* =================================================
+   FORCE COMPACT – PRODUCTION REPORT (FINAL)
+================================================= */
+
+/* override table bootstrap */
+.report-table th,
+.report-table td {
+    padding: 2px 4px !important;
+    font-size: 11px !important;
+    line-height: 1.2 !important;
+    vertical-align: middle;
+}
+
+/* header lebih tipis */
+.report-table thead th {
+    font-weight: 600;
+    background: #f9fafb;
+}
+
+/* parameter 30 menit lebih kecil */
+.report-table th:nth-child(n+3),
+.report-table td:nth-child(n+3) {
+    padding: 2px !important;
+    font-size: 10.5px !important;
+    text-align: center;
+}
+
+/* hilangkan extra tinggi baris */
+.report-table tr {
+    height: auto !important;
+}
+/* ================= PARAMETER SCROLL ================= */
+.parameter-scroll-wrapper {
+    overflow-x: auto;
+    border: 1px solid #dee2e6;
+}
+
+/* sticky kolom kiri */
+.parameter-table .sticky-col {
+    position: sticky;
+    left: 0;
+    background: #fff;
+    z-index: 3;
+}
+
+.parameter-table .sticky-col-2 {
+    position: sticky;
+    left: 160px;
+    background: #fff;
+    z-index: 3;
+}
+
+/* ukuran kolom */
+.parameter-table th,
+.parameter-table td {
+    min-width: 70px;
+    padding: 2px 4px !important;
+    font-size: 11px !important;
+    line-height: 1.2;
+}
+
+.parameter-table th.sticky-col {
+    min-width: 160px;
+    text-align: left;
+}
+
+.parameter-table th.sticky-col-2,
+.parameter-table td.sticky-col-2 {
+    min-width: 70px;
+}
+
+/* header tetap di atas */
+.parameter-table thead th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+/* ===== UHT DASHBOARD TABLE ===== */
+/* ===== UHT DASHBOARD TABLE ===== */
+.uht-table-fixed {
+    table-layout: fixed;
+    width: 100%;
+}
+
+.uht-table-fixed .col-checkpoint {
+    width: 160px;
+    white-space: normal;
+    word-break: break-word;
+    line-height: 1.2;
+}
+
+.uht-table-fixed .col-std {
+    width: 50px;
+}
+
+.uht-table-fixed .col-time {
+    width: 60px;
+    white-space: nowrap;
+}
+
+.uht-table-fixed td {
+    vertical-align: middle;
+}
+
+.bg-danger-subtle {
+    background-color: #fdecea !important;
+}
+
+.text-danger {
+    color: #b02a37 !important;
+}
+
+.check-col {
+    white-space: normal !important;   /* bolehin turun baris */
+    width: 15%;                         /* auto ngikut isi */
+    max-width: 120px;                  /* OPTIONAL: biar ga kegedean */
+}
+
+/* STYLE KHAS DASHBOARD AT */
+
+.at-table {
+    font-size: 13px;
+}
+
+.at-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    letter-spacing: .2px;
+}
+
+.at-table td {
+    padding: 4px 6px;
+}
+
+.at-table thead th {
+    vertical-align: middle;
+}
+
+.at-table .check-col {
+    min-width: 220px;
+    text-align: left;
+}
+
+/* STD kolom */
+.at-table td:nth-child(2) {
+    color: #6c757d;
+}
+
+/* Out spec merah halus */
+.bg-danger-subtle {
+    background-color: #ffe5e5 !important;
+}
+
+/* ===== MODERN DASHBOARD LOOK ===== */
+
+.modern-report {
+    padding: 6px;
+}
+
+/* Card modern */
+.modern-report .card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(20, 67, 139, 0.06);
+    background: #ffffff;
+}
+
+/* Header card */
+.modern-report .card-header {
+    background: transparent;
+    border-bottom: 1px solid #eef2f7;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Filter card */
+.modern-report .card.border {
+    border: none !important;
+}
+
+/* Table modern */
+.modern-report .table {
+    margin-bottom: 0;
+}
+
+.modern-report .table thead {
+    background: #f6f8fc;
+}
+
+.modern-report .table th {
+    font-size: 12px;
+    font-weight: 600;
+    color: #344054;
+}
+
+.modern-report .table td {
+    font-size: 13px;
+    color: #475467;
+}
+
+/* Parameter table highlight */
+.modern-report .at-table tbody tr:hover {
+    background: #f9fbff;
+}
+
+/* Soft badge look */
+.badge-soft {
+    background: #eef4ff;
+    color: #14438B;
+    font-weight: 600;
+}
+
+/* Input modern */
+.modern-report input,
+.modern-report select {
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.modern-report input:focus,
+.modern-report select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59,130,246,.1);
+}
+
+/* Table parameter kiri */
+.check-col {
+    font-weight: 600;
+    color: #344054;
+}
+
+/* Strip & Paper change header */
+.modern-report .table-light {
+    background: #f8fafc !important;
+}
+
+/* info table spacing */
+.info-table th {
+    font-weight: 500;
+    font-size: 11px;
+    width: 45%;
+}
+
+.info-table td {
+    font-size: 13px;
+}
+
+/* base badge modern */
+.badge {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+/* warna khusus */
+.badge-date {
+    background: #eef2ff;
+    color: #3730a3;
+}
+
+.badge-exp {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-shift {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.badge-line {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.badge-sku {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.badge-tank {
+    background: #f5efff;
+    color: #7c03a1;
+}
+/* ================= GLOBAL & TYPOGRAPHY ================= */
+body {
+    background-color: #f3f6f9; /* Background lebih soft */
+    font-family: 'Nunito', sans-serif;
+    color: #4a5568;
+    font-size: 0.9rem; /* Sedikit dikecilkan agar muat banyak */
+}
+
+/* ================= MODERN CARDS ================= */
+.card {
+    border: none !important;
+    border-radius: 16px !important;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03); /* Bayangan halus */
+    transition: transform 0.2s ease;
+    margin-bottom: 24px;
+}
+
+/* Efek hover dikit biar interaktif */
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.card-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid #edf2f7 !important;
+    padding: 1.25rem 1.5rem;
+    font-weight: 700;
+    color: #2d3748;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* ================= MODERN GRADIENT HEADER ================= */
+/* Class baru untuk judul halaman biar "Wah" */
+.page-header-block {
+    background: linear-gradient(135deg, #0d3575 0%, #1a5bc0 100);
+    color: white;
+    padding: 2rem;
+    border-radius: 16px;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px -10px rgba(20, 67, 139, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header-block h2 {
+    font-weight: 800;
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+/* ================= INPUT & FORMS ================= */
+.form-label {
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #718096;
+    margin-bottom: 0.5rem;
+}
+
+.form-control, .form-select {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+    background-color: #f8fafc;
+    transition: all 0.3s;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #fff;
+    border-color: #1a5bc0;
+    box-shadow: 0 0 0 3px rgba(26, 91, 192, 0.15);
+}
+
+/* Tombol Cari jadi Gradient */
+.btn-primary {
+    background: linear-gradient(135deg, #14438B 0%) !important;
+    border: none !important;
+    box-shadow: 0 4px 15px rgba(20, 67, 139, 0.3);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(20, 67, 139, 0.4);
+}
+
+/* ================= TABLES (BAGIAN KRUSIAL) ================= */
+.table-responsive {
+    border-radius: 16px;
+    overflow-x: auto; /* Wajib ada biar ga tumpang tindih */
+}
+
+.table {
+    margin-bottom: 0;
+    white-space: nowrap; /* Mencegah teks turun baris yang bikin tinggi ga rata */
+}
+
+.table thead th {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #e2e8f0;
+    padding: 1rem;
+}
+
+.table tbody td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Menghilangkan border vertikal tabel biar clean */
+.table-bordered {
+    border: none;
+}
+.table-bordered td, .table-bordered th {
+    border: 1px solid #f1f5f9; 
+    border-left: none;
+    border-right: none;
+}
+
+/* ================= BADGES & INFO ================= */
+.badge-custom {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+.badge-soft-primary { background: #ebf4ff; color: #1a5bc0; }
+.badge-soft-success { background: #f0fdf4; color: #16a34a; }
+.badge-soft-warning { background: #fffbeb; color: #d97706; }
+
+/* Info List Style (Pengganti Tabel di Card Kecil) */
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+.info-item:last-child { border-bottom: none; }
+.info-label { font-weight: 600; color: #64748b; font-size: 0.85rem; }
+.info-value { font-weight: 700; color: #1e293b; font-size: 0.9rem; }
+
+/* ===== SUPER COMPACT DASHBOARD ===== */
+
+.modern-report {
+    font-size: 11px;
+}
+
+/* card jadi tipis */
+.modern-report .card {
+    margin-bottom: 12px !important;
+}
+
+.modern-report .card-header {
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+}
+
+.modern-report .card-body {
+    padding: 8px 10px !important;
+}
+
+/* info table atas */
+.info-table th {
+    font-size: 11px;
+    padding: 4px 0;
+}
+
+.info-table td {
+    font-size: 11px;
+}
+
+/* badge kecil */
+.badge {
+    padding: 3px 8px !important;
+    font-size: 11px !important;
+}
+
+/* filter lebih pendek */
+.modern-report .form-control,
+.modern-report .form-select {
+    height: 30px !important;
+    padding: 3px 8px !important;
+    font-size: 11px !important;
+}
+
+/* tombol cari kecil */
+.modern-report .btn {
+    padding: 5px 10px !important;
+    font-size: 11px;
+}
+
+/* parameter super padat */
+
+.at-table th,
+.at-table td {
+    padding: 3px 4px !important;
+    font-size: 11px !important;
+}
+
+.at-table thead th {
+    font-size: 11px !important;
+}
+
+.check-col {
+    min-width: 180px !important;
+}
+
+/* =====================================
+   KECILIN HEADER – STRIP & PAPER CHANGE
+===================================== */
+
+/* target hanya tabel strip & paper */
+.table-compact thead th {
+    font-size: 10px !important;      /* 🔽 lebih kecil */
+    font-weight: 600;
+    padding: 4px 6px !important;     /* 🔽 lebih rapat */
+    line-height: 1.2;
+    white-space: nowrap;             /* jangan turun baris */
+    letter-spacing: 0.3px;
+}
+
+/* isi tabel tetap nyaman dibaca */
+.table-compact tbody td {
+    font-size: 11px;
+    padding: 5px 6px !important;
+    white-space: nowrap;
+}
+
+
+/* scrollbar kelihatan */
+.table-compact::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-compact::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 999px;
+}
+
+.table-compact::-webkit-scrollbar-track {
+    background: #eef1f5;
+}
+
+/* kolom dirapatin */
+.table-compact th:nth-child(1) { width: 40px; }
+.table-compact th:nth-child(2) { width: 60px; }
+.table-compact th:nth-child(3) { width: 90px; }
+.table-compact th:nth-child(4) { width: 80px; }
+.table-compact th:nth-child(5) { width: 70px; }
+.table-compact th:nth-child(6) { width: auto; }
+
+.page-inner {
+    padding: 8px 16px !important;
+}
+
+.main-panel > .container {
+    margin-top: 70px !important;
+}
+/* ===== FIX CARD WAKTU PRODUKSI COMPACT ===== */
+
+.card.waktu-produksi .card-header {
+    padding: 6px 10px !important;
+    font-size: 11px;
+}
+
+.card.waktu-produksi .card-body {
+    padding: 4px 10px !important;
+}
+
+.card.waktu-produksi table th,
+.card.waktu-produksi table td {
+    padding: 6px 8px !important;
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.card.waktu-produksi table th {
+    width: 48%;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* =====================================
+   CARD WAKTU PRODUKSI – NORMALIZED
+   (SAMA DENGAN CARD LAIN)
+===================================== */
+
+.card.waktu-produksi {
+    border-radius: 16px !important;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0,0,0,.03);
+}
+
+/* header – sama seperti card lain */
+.card.waktu-produksi .card-header {
+    padding: 12px 16px !important;
+    font-size: 11px !important;
+    font-weight: 600;
+    background: transparent !important;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* body – DIKEMBALIKAN */
+.card.waktu-produksi .card-body {
+    padding: 16px !important;
+}
+
+/* label – jangan kekecilan */
+.card.waktu-produksi label {
+    font-size: 11px !important;
+    margin-bottom: 4px;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+/* input & select – sama kayak form lain */
+.card.waktu-produksi .form-control,
+.card.waktu-produksi .form-select {
+    height: 34px !important;
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+}
+
+/* jarak antar field */
+.card.waktu-produksi .row {
+    row-gap: 10px !important;
+}
+
+/* =====================================================
+   TOP 3 CARD – UNIFIED SYSTEM (FINAL)
+===================================================== */
+
+.card-top-unified {
+    align-items: stretch; /* 🔑 kunci tinggi sama */
+}
+
+/* card utama */
+.card-top {
+    height: 100%; /* 🔑 bikin semua card sejajar */
+    display: flex;
+    flex-direction: column;
+
+    border-radius: 16px;
+    background: #ffffff;
+    border: none;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+}
+
+/* header */
+.card-top .card-header {
+    padding: 14px 18px;
+    font-size: 11px;
+    font-weight: 700;
+    background: transparent;
+    border-bottom: 1px solid #edf2f7;
+    color: #1e293b;
+    flex-shrink: 0;
+}
+
+/* body */
+.card-top .card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* 🔑 spacing konsisten */
+    flex: 1;   /* 🔑 isi ngikut tinggi card */
+}
+
+/* row di dalam body */
+.card-top .row {
+    row-gap: 12px;
+}
+/* input & select */
+.card-top .form-control,
+.card-top .form-select {
+    height: 38px;
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+/* focus state */
+.card-top .form-control:focus,
+.card-top .form-select:focus {
+    background: #ffffff;
+    border-color: #14438B;
+    box-shadow: 0 0 0 3px rgba(20, 67, 139, 0.12);
+}
+
+/* badge / readonly text */
+.card-top .badge,
+.card-top .form-control[readonly] {
+    height: 38px;
+    display: flex;
+    align-items: center;
+}
+
+/* mobile fallback */
+@media (max-width: 768px) {
+    .card-top {
+        margin-bottom: 12px;
+    }
+}
+
+.card-top {
+    border-radius: 14px;
+}
+
+.card-top .card-header {
+    background: #fff;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+.card-top th {
+    width: 45%;
+    white-space: nowrap;
+}
+
+.card-top td {
+    width: 55%;
+}
+
+/* ===== TOP CARD RESPONSIVE FLEX GRID ===== */
+
+.card-top-unified{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+/* tablet */
+@media (max-width: 1200px){
+    .card-top-unified{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* hp */
+@media (max-width: 768px){
+    .card-top-unified{
+        grid-template-columns: 1fr;
+    }
+}
+
+.card-top{
+    height: auto;
+    min-height: 100%;
+}
+
+.filter-grid{
+    display:grid;
+    grid-template-columns: 180px 160px 160px 1fr 180px;
+    gap:10px;
+}
+
+@media (max-width: 1200px){
+    .filter-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px){
+    .filter-grid{
+        grid-template-columns: 1fr;
+    }
+}
+/* 2 card atas */
+
+.top-two-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:16px;
+}
+
+@media (max-width: 992px){
+    .top-two-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* tabel JAM */
+
+.jam-table th{
+    background:#f8f9fa;
+    font-weight:600;
+}
+
+.jam-table td{
+    font-weight:600;
+}
+/* ROW WAKTU PRODUKSI + RUNNING HOUR */
+
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr; /* kiri lebar, kanan kecil */
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* tablet */
+@media (max-width: 1200px){
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   FIX OVERLAP ANTAR SECTION
+================================= */
+
+.section-block{
+    position: relative;
+    z-index: 1;
+    margin-bottom: 18px;
+}
+
+/* pastikan section berikutnya turun */
+.section-block + .section-block{
+    margin-top: 6px;
+}
+
+/* khusus row waktu produksi */
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 16px;
+    align-items: stretch;
+    clear: both; /* penting */
+}
+
+/* kalau layar kecil */
+@media (max-width:1200px){
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== SYSTEM LAYOUT DASHBOARD STABIL ===== */
+
+.section-block{
+    position: relative;
+    display: block;
+    width: 100%;
+    clear: both;
+    margin-top: 16px;
+}
+
+/* baris 1 */
+.top-two-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* baris 2 */
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 16px;
+}
+
+/* responsive */
+@media (max-width:1200px){
+    .top-two-grid,
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* matikan tinggi paksa */
+.card-top{
+    height: auto !important;
+}
+
+html, body,
+h1, h2, h3, h4, h5, h6,
+p, span, div,
+table, th, td,
+label, a, button,
+input, select, textarea,
+.card, .card-header, .card-body,
+.badge, .btn, .form-control, .form-select {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+/* ===============================
+   SIDEBAR FONT SIZE – COMPACT
+================================ */
+
+/* menu utama */
+.sidebar .nav .nav-item > a p,
+.sidebar .nav .nav-item > a span {
+    font-size: 13px !important;
+}
+
+/* submenu (child) */
+.sidebar .nav-collapse .sub-item {
+    font-size: 12.5px !important;
+}
+
+/* icon sidebar */
+.sidebar .nav .nav-item > a i {
+    font-size: 18px !important;
+}
+
+/* jarak baris biar tetep enak dibaca */
+.sidebar .nav .nav-item > a {
+    line-height: 1.3;
+}
+
+/* =========================================
+   STRIP & PAPER CHANGE – HORIZONTAL SCROLL
+========================================= */
+
+.table-compact {
+    width: 100%;
+    overflow-x: auto;       /* 🔑 scroll kiri-kanan */
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* tabel lebih lebar dari card */
+.table-compact table {
+    min-width: 720px;       /* 🔑 biar bisa digeser */
+    table-layout: auto;
+}
+
+/* header tetap rapi */
+.table-compact thead th {
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* isi tabel */
+.table-compact tbody td {
+    white-space: nowrap;    /* 🔑 data 1 baris */
+    font-size: 11px;
+}
+
+/* scrollbar biar halus */
+.table-compact::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-compact::-webkit-scrollbar-thumb {
+    background: #c1c7cd;
+    border-radius: 999px;
+}
+
+.table-compact::-webkit-scrollbar-track {
+    background: #eef1f5;
+}
+
+
+/* kolom dirapatin */
+.table-compact th:nth-child(1) { width: 40px; }
+.table-compact th:nth-child(2) { width: 60px; }
+.table-compact th:nth-child(3) { width: 90px; }
+.table-compact th:nth-child(4) { width: 80px; }
+.table-compact th:nth-child(5) { width: 70px; }
+.table-compact th:nth-child(6) { width: auto; }
+
+.page-inner {
+    padding: 8px 16px !important;
+}
+
+.main-panel > .container {
+    margin-top: 70px !important;
+}
+/* ===== FIX CARD WAKTU PRODUKSI COMPACT ===== */
+
+.card.waktu-produksi .card-header {
+    padding: 6px 10px !important;
+    font-size: 11px;
+}
+
+.card.waktu-produksi .card-body {
+    padding: 4px 10px !important;
+}
+
+.card.waktu-produksi table th,
+.card.waktu-produksi table td {
+    padding: 6px 8px !important;
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.card.waktu-produksi table th {
+    width: 48%;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* =====================================
+   CARD WAKTU PRODUKSI – NORMALIZED
+   (SAMA DENGAN CARD LAIN)
+===================================== */
+
+.card.waktu-produksi {
+    border-radius: 16px !important;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0,0,0,.03);
+}
+
+/* header – sama seperti card lain */
+.card.waktu-produksi .card-header {
+    padding: 12px 16px !important;
+    font-size: 11px !important;
+    font-weight: 600;
+    background: transparent !important;
+    border-bottom: 1px solid #edf2f7;
+}
+
+/* body – DIKEMBALIKAN */
+.card.waktu-produksi .card-body {
+    padding: 16px !important;
+}
+
+/* label – jangan kekecilan */
+.card.waktu-produksi label {
+    font-size: 11px !important;
+    margin-bottom: 4px;
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+/* input & select – sama kayak form lain */
+.card.waktu-produksi .form-control,
+.card.waktu-produksi .form-select {
+    height: 34px !important;
+    padding: 6px 10px !important;
+    font-size: 11px !important;
+}
+
+/* jarak antar field */
+.card.waktu-produksi .row {
+    row-gap: 10px !important;
+}
+
+/* =====================================================
+   TOP 3 CARD – UNIFIED SYSTEM (FINAL)
+===================================================== */
+
+.card-top-unified {
+    align-items: stretch; /* 🔑 kunci tinggi sama */
+}
+
+/* card utama */
+.card-top {
+    height: 100%; /* 🔑 bikin semua card sejajar */
+    display: flex;
+    flex-direction: column;
+
+    border-radius: 16px;
+    background: #ffffff;
+    border: none;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.05);
+}
+
+/* header */
+.card-top .card-header {
+    padding: 14px 18px;
+    font-size: 11px;
+    font-weight: 700;
+    background: transparent;
+    border-bottom: 1px solid #edf2f7;
+    color: #1e293b;
+    flex-shrink: 0;
+}
+
+/* body */
+.card-top .card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* 🔑 spacing konsisten */
+    flex: 1;   /* 🔑 isi ngikut tinggi card */
+}
+
+/* row di dalam body */
+.card-top .row {
+    row-gap: 12px;
+}
+
+/* label */
+.card-top label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 4px;
+}
+
+/* input & select */
+.card-top .form-control,
+.card-top .form-select {
+    height: 38px;
+    padding: 8px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+}
+
+/* focus state */
+.card-top .form-control:focus,
+.card-top .form-select:focus {
+    background: #ffffff;
+    border-color: #14438B;
+    box-shadow: 0 0 0 3px rgba(20, 67, 139, 0.12);
+}
+
+/* badge / readonly text */
+.card-top .badge,
+.card-top .form-control[readonly] {
+    height: 38px;
+    display: flex;
+    align-items: center;
+}
+
+/* mobile fallback */
+@media (max-width: 768px) {
+    .card-top {
+        margin-bottom: 12px;
+    }
+}
+
+.card-top {
+    border-radius: 14px;
+}
+
+.card-top .card-header {
+    background: #fff;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+.card-top th {
+    width: 45%;
+    white-space: nowrap;
+}
+
+.card-top td {
+    width: 55%;
+}
+
+/* ===== TOP CARD RESPONSIVE FLEX GRID ===== */
+
+.card-top-unified{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+/* tablet */
+@media (max-width: 1200px){
+    .card-top-unified{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* hp */
+@media (max-width: 768px){
+    .card-top-unified{
+        grid-template-columns: 1fr;
+    }
+}
+
+.card-top{
+    height: auto;
+    min-height: 100%;
+}
+
+.filter-grid{
+    display:grid;
+    grid-template-columns: 180px 160px 160px 1fr 180px;
+    gap:10px;
+}
+
+@media (max-width: 1200px){
+    .filter-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px){
+    .filter-grid{
+        grid-template-columns: 1fr;
+    }
+}
+/* 2 card atas */
+
+.top-two-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:16px;
+}
+
+@media (max-width: 992px){
+    .top-two-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* tabel JAM */
+
+.jam-table th{
+    background:#f8f9fa;
+    font-weight:600;
+}
+
+.jam-table td{
+    font-weight:600;
+}
+/* ROW WAKTU PRODUKSI + RUNNING HOUR */
+
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr; /* kiri lebar, kanan kecil */
+    gap: 16px;
+    align-items: stretch;
+}
+
+/* tablet */
+@media (max-width: 1200px){
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   FIX OVERLAP ANTAR SECTION
+================================= */
+
+.section-block{
+    position: relative;
+    z-index: 1;
+    margin-bottom: 18px;
+}
+
+/* pastikan section berikutnya turun */
+.section-block + .section-block{
+    margin-top: 6px;
+}
+
+/* khusus row waktu produksi */
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 16px;
+    align-items: stretch;
+    clear: both; /* penting */
+}
+
+/* kalau layar kecil */
+@media (max-width:1200px){
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== SYSTEM LAYOUT DASHBOARD STABIL ===== */
+
+.section-block{
+    position: relative;
+    display: block;
+    width: 100%;
+    clear: both;
+    margin-top: 16px;
+}
+
+/* baris 1 */
+.top-two-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* baris 2 */
+.second-row-grid{
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 16px;
+}
+
+/* responsive */
+@media (max-width:1200px){
+    .top-two-grid,
+    .second-row-grid{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* matikan tinggi paksa */
+.card-top{
+    height: auto !important;
+}
+
+html, body,
+h1, h2, h3, h4, h5, h6,
+p, span, div,
+table, th, td,
+label, a, button,
+input, select, textarea,
+.card, .card-header, .card-body,
+.badge, .btn, .form-control, .form-select {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system,BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+/* ===============================
+   SIDEBAR FONT SIZE – COMPACT
+================================ */
+
+/* menu utama */
+.sidebar .nav .nav-item > a p,
+.sidebar .nav .nav-item > a span {
+    font-size: 13px !important;
+}
+
+/* submenu (child) */
+.sidebar .nav-collapse .sub-item {
+    font-size: 12.5px !important;
+}
+
+/* icon sidebar */
+.sidebar .nav .nav-item > a i {
+    font-size: 18px !important;
+}
+
+/* jarak baris biar tetep enak dibaca */
+.sidebar .nav .nav-item > a {
+    line-height: 1.3;
+}
+
+/* =========================================
+   STRIP & PAPER CHANGE – HORIZONTAL SCROLL
+========================================= */
+
+.table-compact {
+    width: 100%;
+    overflow-x: auto;       /* 🔑 scroll kiri-kanan */
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* tabel lebih lebar dari card */
+.table-compact table {
+    min-width: 720px;       /* 🔑 biar bisa digeser */
+    table-layout: auto;
+}
+
+/* header tetap rapi */
+.table-compact thead th {
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* isi tabel */
+.table-compact tbody td {
+    white-space: nowrap;    /* 🔑 data 1 baris */
+    font-size: 11px;
+}
+
+/* scrollbar biar halus */
+.table-compact::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-compact::-webkit-scrollbar-thumb {
+    background: #c1c7cd;
+    border-radius: 999px;
+}
+
+.table-compact::-webkit-scrollbar-track {
+    background: #eef1f5;
+}
+
+/* =====================
+   STRIP CHANGE – NO SCROLL
+===================== */
+.table-compact.no-scroll {
+    overflow-x: hidden !important;
+}
+
+.table-compact.no-scroll table {
+    width: 100% !important;
+    min-width: unset !important;
+    table-layout: fixed;
+}
+
+.jam-table td {
+    vertical-align: middle;
+    font-weight: 500;
+}
+
+/* ===============================
+   SIDEBAR SMOOTH COLLAPSE
+================================= */
+
+.sidebar .collapse {
+    transition: all 0.35s ease;
+}
+
+.sidebar .collapsing {
+    transition: height 0.35s ease;
+}
+
+/* efek fade + slide */
+.sidebar .nav-collapse {
+    transition: all 0.3s ease;
+}
+
+.sidebar .collapse:not(.show) {
+    opacity: 0;
+    transform: translateY(-5px);
+}
+
+.sidebar .collapse.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===============================
+   SIDEBAR HOVER ANIMATION
+================================= */
+
+.sidebar .nav-item > a {
+    transition: all 0.25s ease;
+}
+
+.sidebar .nav-item > a:hover {
+    background: #f1f5f9;
+    transform: translateX(4px);
+}
+.sidebar-child li a {
+    transition: all 0.25s ease;
+}
+
+.sidebar-child li a:hover {
+    transform: translateX(6px);
+}
+.sidebar .caret {
+    transition: transform 0.3s ease;
+}
+
+/* kalau collapse open */
+.sidebar a[aria-expanded="true"] .caret {
+    transform: rotate(180deg);
+}
+.sidebar .nav-collapse a.active {
+    background: linear-gradient(135deg, #14438B, #1a5bc0);
+    color: white !important;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(20, 67, 139, 0.3);
+    transition: all 0.3s ease;
+}
+.sidebar {
+    animation: slideSidebar 0.5s ease;
+}
+
+@keyframes slideSidebar {
+    from {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   GLOBAL TABLE SIZE – SYSTEM WIDE 11px
+========================================= */
+
+/* semua table */
+.table thead th {
+    font-size: 11px !important;
+    padding: 6px 10px !important;
+    font-weight: 600;
+}
+
+.table tbody td {
+    font-size: 11px !important;
+    padding: 6px 10px !important;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+/* tombol kecil di dalam table */
+.table .btn-sm {
+    font-size: 10px !important;
+    padding: 3px 6px !important;
+}
+
+/* pagination ikut kecil */
+.pagination .page-link {
+    font-size: 11px !important;
+    padding: 4px 8px !important;
+}
+
+.badge-low {
+    background: #fef9c3;
+    color: #0c5c96;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.badge-high {
+    background: #ec1f1f;
+    color: #fef9c3;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+/* font standar*/
+.at-table td.std-text {
+    font-size: 8px !important;
+    line-height: 1.1;
+    font-weight: 600;
+    color: #3d423f;
+    font-style: italic;
+    
+}
